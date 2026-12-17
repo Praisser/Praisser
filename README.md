@@ -4,9 +4,6 @@
   <a href="mailto:mhmmdwasifahmed@gmail.com">
     <img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://linkedin.com/in/praisser">
-    <img src="https://img.shields.io/badge/LinkedIn-praisser-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
 </p>
 
 ---
